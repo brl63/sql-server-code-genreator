@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Genrator business/Genrator business.csproj" Id="714822ef-a1a9-46bd-8e55-17c903138444" />
+  <Project Path="genrator Data/genrator Data.csproj" Id="c527509b-b5e8-4670-922e-64c4bce8e801" />
+  <Project Path="sql server code genrator/sql server code genrator.csproj" Id="a4628d43-6b72-4277-bf5f-3b25b74d5c31" />
+</Solution>
